@@ -78,8 +78,10 @@ services:
       DB_PASSWORD: ${DB_PASSWORD:?}
     volumes:
       - ./docker/pgbouncer/pgbouncer.ini:/etc/pgbouncer/pgbouncer.ini:ro
+    # Explicit owner and mode: on a container restart Docker re-creates a bare tmpfs as root 0755 (first start is 1777),
+    # so the postgres user (uid 70) can no longer write userlist.txt and pgbouncer crash-loops.
     tmpfs:
-      - /etc/pgbouncer-run
+      - /etc/pgbouncer-run:uid=70,gid=70,mode=0700
     depends_on:
       postgres:
         condition: service_healthy
