@@ -50,14 +50,14 @@ x-backend: &backend
 
 services:
   postgres:
-    image: postgres:16-alpine
+    image: postgres:18-alpine
     environment:
       POSTGRES_DB: yuzdanyuz
       POSTGRES_USER: yuzdanyuz
       POSTGRES_PASSWORD: loadtest
     command: ["postgres", "-c", "max_connections=200", "-c", "shared_buffers=256MB"]
     tmpfs:
-      - /var/lib/postgresql/data
+      - /var/lib/postgresql
     healthcheck:
       test: ["CMD", "pg_isready", "-U", "yuzdanyuz", "-d", "yuzdanyuz"]
       interval: 2s
@@ -65,7 +65,7 @@ services:
       retries: 30
 
   redis:
-    image: redis:7-alpine
+    image: redis:8-alpine
     command: ["redis-server", "--save", "", "--appendonly", "no"]
     healthcheck:
       test: ["CMD", "redis-cli", "ping"]
