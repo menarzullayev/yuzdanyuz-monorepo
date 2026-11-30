@@ -72,4 +72,4 @@ whitenoise==6.12.0
 # ── Monitoring ────────────────────────────────────────────────────────────────
 # Here rather than production.txt so tests and CI exercise the Sentry integration;
 # init_sentry() does nothing without SENTRY_DSN.
-sentry-sdk[django]==2.75.0     # Task 10: Error tracking + performance tracing
+sentry-sdk[django]==3.0.1     # Task 10: Error tracking + performance tracing
