@@ -3,6 +3,18 @@
 Versions follow [Semantic Versioning](https://semver.org/); entries after 0.1.0 are written
 by release-please from Conventional Commits (`.github/workflows/release-please.yml`).
 
+## [0.2.0](https://github.com/menarzullayev/yuzdanyuz-monorepo/compare/v0.1.0...v0.2.0) (2026-12-03)
+
+
+### Features
+
+* **deploy:** single-host production compose stack behind Cloudflare Tunnel ([#100](https://github.com/menarzullayev/yuzdanyuz-monorepo/issues/100)) ([ccf81cc](https://github.com/menarzullayev/yuzdanyuz-monorepo/commit/ccf81cc5cba7116508eddba226e4feeaebfae755))
+
+
+### Bug fixes
+
+* **ops:** keep pgbouncer tmpfs writable after container restarts ([#101](https://github.com/menarzullayev/yuzdanyuz-monorepo/issues/101)) ([ba25316](https://github.com/menarzullayev/yuzdanyuz-monorepo/commit/ba253161f45e773156c7b59eeddd2bdb88f3a945))
+
 ## 0.1.0 (2026-11-26)
 
 First tagged version: the state of `main` after the production-readiness audit work.
