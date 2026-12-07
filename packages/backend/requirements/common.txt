@@ -55,7 +55,7 @@ httpx2==2.16.2                 # anthropic 2.x HTTP layer (Sentry instruments it
 # ── HTTP Client ───────────────────────────────────────────────────────────────
 httpx==0.28.1                  # Task 2, 7: Async HTTP (Payme, Click, Telegram)
 requests==2.34.2               # Task 2, 7: allauth Google OAuth + Payme/Click
-cryptography==50.0.2           # Task 2: allauth Google JWT verification
+cryptography==51.0.0           # Task 2: allauth Google JWT verification
 
 # ── Observability (Task 10) ───────────────────────────────────────────────────
 django-prometheus==2.5.0       # /metrics endpoint (Prometheus exporter)
