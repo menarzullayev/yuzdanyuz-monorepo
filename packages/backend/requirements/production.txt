@@ -10,13 +10,13 @@ gunicorn==27.0.1               # Production WSGI server
 
 # ── OpenTelemetry (Task 10) ───────────────────────────────────────────────────
 # Wrapped at runtime with `opentelemetry-instrument` (entrypoint.sh OTEL_ENABLED).
-opentelemetry-distro==0.66b2
-opentelemetry-exporter-otlp==1.45.2
-opentelemetry-instrumentation-django==0.66b2
-opentelemetry-instrumentation-celery==0.66b2
-opentelemetry-instrumentation-psycopg2==0.66b2
-opentelemetry-instrumentation-redis==0.66b2
-opentelemetry-instrumentation-requests==0.66b2
+opentelemetry-distro==0.66b3
+opentelemetry-exporter-otlp==1.45.3
+opentelemetry-instrumentation-django==0.66b3
+opentelemetry-instrumentation-celery==0.66b3
+opentelemetry-instrumentation-psycopg2==0.66b3
+opentelemetry-instrumentation-redis==0.66b3
+opentelemetry-instrumentation-requests==0.66b3
 
 # ── Security ──────────────────────────────────────────────────────────────────
 django-ratelimit==4.1.0        # Task 3, 4: Rate limiting (anti-scraping)
